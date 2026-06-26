@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>My Portfolio & Academic Management Site</h1>
+            
+    </header>
+<hr />
+
+    <main>
+        <section id="home">
+    <div class="home-container">
+<img src="img/profile.png" alt="Ozioma Chukwuemeka" width="200">
+    <h1>Ozioma Chukwuemeka</h1>
+    <p class="welcome">Hi there! Welcome to my portfolio and Academic management site!</p>
+    <p class="bio">I am a university student passionate about web development, 
+    IT Support, Artificial Intelligence, cybersecurity and digital innovation. This site showcases my academic journey, 
+    skills, and projects.</p>
+            </div>        
+        </section>
+        <hr />
+
+ <nav>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#academicplanner">Academic Planner</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+<hr />
+
+        <section id="about">
+            <h2>About</h2>
+            <u1>
+                <li>Educational Background:
+                <p>I am currently an undergraduate studying Cybersecurity, with a strong interest in technology, information security, artificial intelligence, and digital innovation. Alongside my academic studies, I have pursued professional development through industry-focused certifications, including IT Support from Digital Witch IT Support, Automation from Witty Automations, Introduction to Cybersecurity from Cisco, and Python Essentials from Cisco. These programs have strengthened my technical knowledge and practical problem-solving abilities in IT support, automation, cybersecurity, and emerging technologies.</p>
+                </li>
+                <hr />
+                <li>Career Aspirations:
+                <p>My career aspiration is to build a successful career in Cybersecurity, Artificial Intelligence, and technology while leveraging my experience in business development and lead generation. I aim to become a skilled technology professional who helps organizations secure their digital assets, implement intelligent solutions, and adapt to an evolving digital landscape. In the long term, I hope to combine my expertise in cybersecurity, AI, automation, and business operations to develop innovative solutions that drive efficiency, security, and growth.</p>
+                </li>
+                <hr />
+                <li>Technical Skills:
+                <p>I possess skills in lead generation, IT support, workflow automation, CRM management, business development, and research. I am experienced in using tools such as HubSpot, Apollo, LinkedIn Sales Navigator, Salesforce, Airtable, Monday.com, Zapier, Make.com, Notion, and Google Workspace. I also have foundational knowledge of HTML, CSS, JavaScript, cybersecurity concepts, Python programming, and AI technologies. My certifications in IT Support, Automation, and Cybersecurity have enhanced my ability to troubleshoot technical issues, optimize workflows, and implement efficient business processes.</p>
+                </li>
+                <hr />
+                <li>Hobbies and Interests:
+                <p>Outside of academics and work, I enjoy exploring emerging technologies, learning about cybersecurity and artificial intelligence trends, and continuously developing new technical skills. I am passionate about innovation, automation, and discovering how AI can be used to solve real-world problems. I also enjoy networking, content creation, football, video editing, photography, and activities that promote personal growth, leadership development, and lifelong learning.</p>
+                </li>
+            </u1>
+        </section>
+<hr/>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <p>Here are some of my recent projects:</p>
+            <ul>
+                <li>Project 1: Streamlining HR operations using Monday and GoHighLevel.</li>
+                <img src="img/project1.png" alt="Project 1" width="400">
+                <li>Project 2: Lead generation using Airtable and Apollo.</li>
+                <img src="img/project2.png" alt="Project 2" width="400"> 
+                <li>Project 3: AWS Cloud</li>
+                <img src="img/project6.png" alt="Project 3" width="400">
+                <p>Click below to watch a video guide on AWS Identity setup and implementation.</p>
+
+<div class="video-container">
+    <iframe
+        id="youtube-video"
+        src="https://www.youtube.com/embed/_xjCnV-Zcpk?rel=0"
+        title="Project Demo"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+    </iframe>
+</div>
+            </ul>
+        </section>
+<hr />
+
+<section id="academicplanner" class="academic-planner">
+    <h2>Academic Planner</h2>
+
+    <div class="add-task">
+        <input type="text" id="task-input" placeholder="Enter a task">
+        <button id="add-task-btn">Add Task</button>
+    </div>
+
+    <table id="planner-table">
+    <caption>Academic Planner Tasks</caption>
+
+        <thead>
+            <tr>
+                <th>Task</th>
+                <th>Status</th>
+                <th>Note</th>
+            </tr>
+        </thead>
+
+        <tbody id="taskList">
+            <!-- Tasks added by JavaScript -->
+        </tbody>
+    </table>
+</section>
+<hr />
+
+<section id="contact" class="contact-container">
+            <h2>Contact Me</h2>
+    <form>
+
+        <div>
+            <label for="name">Name</label><br>
+            <input type="text" id="name" name="name" required>
+        </div>
+
+        <br>
+
+        <div>
+            <label for="email">Email Address</label><br>
+            <input type="email" id="email" name="email" required>
+        </div>
+
+        <br>
+
+        <div>
+            <label for="phone">Phone Number</label><br>
+            <input type="tel" id="phone" name="phone" required>
+        </div>
+
+        <br>
+
+        <div>
+            <label for="message">Message</label><br>
+            <textarea id="message" name="message" rows="6" cols="40" required></textarea>
+        </div>
+
+        <br>
+
+        <button type="submit">Send Message</button>
+    </form>
+    </main>
+    <footer>
+    <a href="mailto:oziomaprincesschukwuemeka@gmail.com">📧 Email</a> |
+    <a href="https://www.linkedin.com/in/princessoz/" target="_blank">💼 LinkedIn</a>
+
+    <p>&copy; 2026 Ozioma Chukwuemeka. All Rights Reserved.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

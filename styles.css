@@ -1,0 +1,452 @@
+/* =========================
+   GOOGLE FONT IMPORT
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* =========================
+   GLOBAL STYLING
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f8fafc;
+    color: #334155;
+    line-height: 1.8;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+    border-bottom: 5px solid #f97316;
+}
+
+header h1 {
+    font-size: 2.7rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+nav {
+    background: #1e293b;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    padding: 15px 0;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.15);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all .3s ease;
+    position: relative;
+}
+
+nav ul li a:hover {
+    color: #f97316;
+}
+
+nav ul li a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    left: 0;
+    bottom: -5px;
+    background: #f97316;
+    transition: .3s;
+}
+
+nav ul li a:hover::after {
+    width: 100%;
+}
+
+/* =========================
+   MAIN LAYOUT
+========================= */
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px;
+}
+
+/* =========================
+   SECTION CARDS
+========================= */
+
+section,
+.academic-planner,
+.contact-container {
+    background: white;
+    margin: 40px 0;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 35px rgba(15,23,42,.08);
+    border-top: 4px solid #f97316;
+}
+
+section h2,
+.academic-planner h2,
+.contact-container h2 {
+    text-align: center;
+    color: #0f172a;
+    margin-bottom: 25px;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+/* =========================
+   HOME SECTION
+========================= */
+
+.home-container {
+    text-align: center;
+}
+
+.home-container img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid #f97316;
+    box-shadow: 0 8px 25px rgba(249,115,22,.25);
+    margin-bottom: 20px;
+}
+
+.home-container h2 {
+    color: #0f172a;
+    margin-bottom: 10px;
+    font-size: 2rem;
+}
+
+.welcome {
+    color: #f97316;
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.bio {
+    max-width: 850px;
+    margin: auto;
+    color: #475569;
+    font-size: 1.05rem;
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+#about li {
+    color: #0f172a;
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-top: 20px;
+}
+
+#about p {
+    text-align: justify;
+    color: #475569;
+    margin-top: 10px;
+    padding-left: 15px;
+    border-left: 4px solid #f97316;
+}
+
+/* =========================
+   PROJECTS
+========================= */
+
+#projects p {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#projects ul {
+    list-style: none;
+}
+
+#projects li {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #0f172a;
+    margin-top: 30px;
+    text-align: center;
+}
+.video-container {
+    position: relative;
+    width: 100%;
+    max-width: 900px;
+    margin: 40px auto;   /* This centers it horizontally */
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.video-container::before {
+    content: "";
+    display: block;
+    padding-top: 56.25%; /* 16:9 */
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* =========================
+   ACADEMIC PLANNER
+========================= */
+
+#planner-table {
+    width: 100%;
+    margin-top: 25px;
+    border-collapse: collapse;
+}
+
+#planner-table th,
+#planner-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+#planner-table th {
+    background-color: #1f2a44;
+    color: white;
+    font-weight: 600;
+}
+
+#planner-table tr:nth-child(even) {
+    background-color: #f8f9fc;
+}
+
+#planner-table select,
+#planner-table input[type="text"] {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+#planner-table select:focus,
+#planner-table input[type="text"]:focus {
+    outline: none;
+    border-color: #ff6b00;
+}
+
+.academic-planner {
+    overflow-x: auto;
+}
+
+/* =========================
+   CONTACT FORM
+========================= */
+
+.contact-container form {
+    max-width: 700px;
+    margin: auto;
+}
+
+.contact-container label {
+    font-weight: 600;
+    color: #0f172a;
+}
+
+.contact-container input,
+.contact-container textarea {
+    width: 100%;
+    padding: 14px;
+    border: 2px solid #cbd5e1;
+    border-radius: 10px;
+    margin-top: 8px;
+    font-family: inherit;
+}
+
+.contact-container input:focus,
+.contact-container textarea:focus {
+    outline: none;
+    border-color: #f97316;
+}
+
+.contact-container button {
+    width: 100%;
+    background: #f97316;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.contact-container button:hover {
+    background: #ea580c;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    margin-top: 40px;
+    border-top: 5px solid #f97316;
+}
+
+footer a {
+    color: #f97316;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+footer a:hover {
+    color: #fdba74;
+}
+
+footer p {
+    margin-top: 15px;
+}
+
+/* =========================
+   HORIZONTAL RULES
+========================= */
+
+hr {
+    border: none;
+    height: 1px;
+    background: #e2e8f0;
+    margin: 30px auto;
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    section,
+    .academic-planner,
+    .contact-container {
+        padding: 25px;
+    }
+
+    .home-container img {
+        width: 180px;
+        height: 180px;
+    }
+
+    #task-input {
+        width: 100%;
+    }
+
+    main {
+        padding: 15px;
+    }
+}
+
+nav a:hover {
+    color: #ff6b00;
+}
+
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+    }
+
+    .add-task {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+    }
+
+    img,
+    video {
+        width: 100%;
+        height: auto;
+    }
+
+nav ul li a:focus {
+    outline: 2px solid #f97316;
+    outline-offset: 4px;
+}
+
+/* =========================
+   STATUS COLOURS
+========================= */
+
+.status-pending {
+    background-color: #f59e0b;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.status-progress {
+    background-color: #2563eb;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.status-completed {
+    background-color: #16a34a;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.status-delayed {
+    background-color: #dc2626;
+    color: #ffffff;
+    font-weight: 600;
+}
